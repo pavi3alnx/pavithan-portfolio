@@ -1,0 +1,35 @@
+/* CV-backed content, using the existing editorial typography and palette. */
+.project-image-slot { position: relative; z-index: 1; text-align: center; color: #365d4e; padding: 28px; }
+.project-image-slot > svg { margin-bottom: 18px; }
+.project-image-slot strong { display: block; font-size: clamp(32px, 4vw, 54px); font-weight: 600; letter-spacing: -2px; }
+.project-image-slot p { margin-top: 18px; font-size: 10px; letter-spacing: 1.5px; }
+.project-lavender .project-image-slot { color: #775d7b; }
+.project-pink .project-image-slot { color: #95655d; }
+.project-info .project-role { font-weight: 600; color: var(--ink); line-height: 1.8; }
+.project-role span { color: var(--muted); font-weight: 400; }
+.project-info, .skill-group, .certification-entry { min-width: 0; }
+.tags span { overflow-wrap: anywhere; }
+.project-details h5 { color: var(--ink); font-size: 14px; margin: 22px 0 10px; font-weight: 600; }
+.project-details ul { padding-left: 18px; margin: 10px 0; }
+.project-details li + li { margin-top: 10px; }
+.project-links a { text-decoration: underline; text-underline-offset: 4px; }
+.timeline article + article { margin-top: 34px; }
+.timeline article > p:not(.eyebrow) { font-size: 14px; color: var(--muted); line-height: 1.9; }
+.certification-entry { margin-top: 34px; }
+.certification-entry > svg { color: var(--green); margin-bottom: 18px; }
+.certification-entry h3 { font-size: 17px; line-height: 1.7; font-weight: 600; margin-bottom: 12px; }
+.certification-entry p { color: var(--muted); font-size: 14px; line-height: 1.9; }
+.certification-entry img { display: block; width: 100%; height: auto; margin-top: 20px; }
+.certification-entry a { display: inline-block; margin-top: 15px; text-decoration: underline; text-underline-offset: 4px; }
+.phone-link { display: inline-block; margin-top: 12px; font-size: 14px; color: var(--muted); }
+.email-link { overflow-wrap: anywhere; }
+@media (max-width: 1100px) {
+ .tech-logos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 12px; }
+ .tech-logo { justify-content: center; min-width: 0; }
+}
+@media (max-width: 760px) {
+ .project-image-slot p { font-size: 9px; }
+ .project-info .project-role { font-size: 13px; }
+ .tags { gap: 7px; }
+ .tags span { font-size: 11px; }
+}
