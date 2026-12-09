@@ -42,30 +42,40 @@ export const projects = [
     "id": "swiftdrop",
     "name": "SwiftDrop",
     "subtitle": "Smart Parcel Delivery & Logistics Management System",
-    "description": "A team-built, microservices-based parcel delivery platform for booking, courier dispatch, shipment tracking, and delivery operations, with five services and service-specific PostgreSQL databases.",
-    "role": "Full-Stack Developer",
-    "duration": "Ongoing",
-    "context": "Team project",
+    "description": "A team-built, microservices-based parcel delivery platform. My individual contributions focused on the courier experience and the project's continuous integration pipeline.",
+    "role": "Full-Stack Developer – Courier Module & CI Pipeline",
+    "duration": "Completed",
+    "team": "Team Zentro",
+    "category": "Enterprise Application Development",
     "status": "Team project",
     "theme": "lavender",
     "image": "",
     "github": "https://github.com/pirathee587/Zentro",
     "demo": "",
     "stack": [
-      "Java",
+      "React",
+      "TypeScript",
       "Spring Boot",
-      "React.js",
+      "PostgreSQL",
       "GraphQL",
       "REST APIs",
-      "Microservices",
-      "PostgreSQL",
+      "gRPC",
+      "Apache Kafka",
       "Supabase",
-      "Docker",
       "Keycloak",
-      "OAuth 2.0",
-      "API Gateway",
-      "Git / GitHub",
-      "CI"
+      "Docker",
+      "GitHub Actions"
+    ],
+    "screenshots": [
+      { "src": "/projects/swiftdrop/08-landing-page-light.webp", "title": "Landing page — light mode" },
+      { "src": "/projects/swiftdrop/01-courier-today-dashboard.webp", "title": "Courier Today dashboard" },
+      { "src": "/projects/swiftdrop/02-assigned-deliveries.webp", "title": "Assigned deliveries" },
+      { "src": "/projects/swiftdrop/03-delivery-details.webp", "title": "Delivery details" },
+      { "src": "/projects/swiftdrop/04-proof-of-delivery.webp", "title": "Proof of Delivery" },
+      { "src": "/projects/swiftdrop/05-courier-earnings.webp", "title": "Courier earnings" },
+      { "src": "/projects/swiftdrop/06-courier-profile.webp", "title": "Courier profile" },
+      { "src": "/projects/swiftdrop/07-courier-dashboard-dark-mode.webp", "title": "Courier dashboard — dark mode" },
+      { "src": "/projects/swiftdrop/11-login-page-light.webp", "title": "Login page — light mode" }
     ],
     "features": [
       "Parcel booking, courier dispatch, shipment tracking, and delivery operations.",
@@ -73,9 +83,11 @@ export const projects = [
       "Courier dashboards, profile management, delivery assignments, and last-mile delivery workflows."
     ],
     "contributions": [
-      "Developed the Courier Management module, including courier dashboards, profile management, delivery assignments, and last-mile delivery workflows.",
-      "Integrated React.js with Spring Boot services using GraphQL and REST APIs.",
-      "Contributed to role-based access control, API integration, debugging, and functional testing of courier-related features."
+      "Built the Courier Today dashboard to give couriers a clear view of their daily workload.",
+      "Implemented assigned delivery management and courier profile and availability management.",
+      "Developed delivery status operations using REST APIs and gRPC.",
+      "Implemented Proof of Delivery and failed delivery reporting workflows.",
+      "Set up the GitHub Actions CI pipeline for automated project checks."
     ]
   },
   {
